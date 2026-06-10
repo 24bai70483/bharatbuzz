@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BharatBuzz – Your Daily News Hub</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span id="live-date">Loading date...</span>
+    <span>🇮🇳 BharatBuzz – Powered by Students, Not Algorithms</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-bb">Bharat</span><span class="logo-buzz">Buzz</span>
+        <span class="logo-tag">समाचार हर पल</span>
+      </div>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search news..." />
+        <button onclick="searchNews()">🔍</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV / CATEGORY TABS -->
+  <nav class="category-nav">
+    <div class="nav-inner" id="category-tabs">
+      <!-- filled by JS -->
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- BREAKING BANNER -->
+    <div class="breaking-banner">
+      <span class="breaking-label">BREAKING</span>
+      <div class="ticker-wrap">
+        <div class="ticker" id="ticker">
+          &nbsp;🔴 ICC T20 World Cup: India vs Netherlands today &nbsp;|&nbsp;
+          🔴 FIFA World Cup 2026 Trophy on India tour &nbsp;|&nbsp;
+          🔴 Japanese PM Takaichi resigns &nbsp;|&nbsp;
+          🔴 IPL 2026 mega auction list released by BCCI &nbsp;|&nbsp;
+          🔴 India-AI Impact Summit wraps up in New Delhi &nbsp;
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div id="hero-card" class="hero-card">
+        <!-- filled by JS -->
+      </div>
+      <div class="hero-side" id="hero-side-cards">
+        <!-- filled by JS -->
+      </div>
+    </section>
+
+    <!-- SECTION LABEL -->
+    <div class="section-label">
+      <span id="section-title">📰 All News</span>
+      <span class="article-count" id="article-count"></span>
+    </div>
+
+    <!-- ARTICLES GRID -->
+    <div class="news-grid" id="news-grid">
+      <!-- filled by JS -->
+    </div>
+
+    <!-- NO RESULTS -->
+    <div class="no-results hidden" id="no-results">
+      <p>😕 No articles found. Try a different search or category.</p>
+    </div>
+
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-overlay hidden" id="modal-overlay" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>BharatBuzz</strong>
+        <p>A student project built with ❤️ to keep India informed.</p>
+      </div>
+      <div class="footer-links">
+        <span>About</span>
+        <span>Contact</span>
+        <span>Privacy</span>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 BharatBuzz. All rights reserved. News sourced from public outlets.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
